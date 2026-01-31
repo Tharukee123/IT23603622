@@ -1,0 +1,49 @@
+# Git Repository Link
+
+## Instructions for Student:
+
+After creating your GitHub repository, please update this file with your actual repository URL.
+
+### Steps to create and upload:
+
+1. Create a new GitHub repository (public)
+   - Go to https://github.com/new
+   - Repository name: swift-translator-tests
+   - Make sure it's PUBLIC
+   - Don't initialize with README (we already have one)
+
+2. Push your code to GitHub:
+   ```bash
+   cd swift-translator-tests
+   git init
+   git add .
+   git commit -m "Initial commit: Swift Translator automated tests"
+   git branch -M main
+   git remote add origin YOUR_REPOSITORY_URL
+   git push -u origin main
+   ```
+
+3. Update this file with your repository URL:
+
+---
+
+**Repository URL:** https://github.com/YOUR_USERNAME/swift-translator-tests
+
+---
+
+### Verification Checklist:
+- [ ] Repository is PUBLIC (not private)
+- [ ] README.md is visible
+- [ ] All test files are uploaded
+- [ ] package.json is present
+- [ ] Repository link is updated above
+- [ ] Repository is accessible without login
+
+### Important Notes:
+- Make sure your repository is publicly accessible
+- The repository will be accessed during marking
+- Repositories that cannot be accessed will not be evaluated
+- Do not make the repository private after submission
+
+### Test Your Repository:
+Open your repository link in an incognito/private browser window to verify it's publicly accessible.

@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Test results
+test-results/
+playwright-report/
+test-results.json
+
+# Screenshots and videos
+screenshots/
+videos/
+
+# Playwright
+playwright/.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local

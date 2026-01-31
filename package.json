@@ -1,0 +1,24 @@
+{
+  "name": "swift-translator-tests",
+  "version": "1.0.0",
+  "description": "Automated testing for Swift Translator (Singlish to Sinhala)",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "singlish",
+    "sinhala",
+    "translator"
+  ],
+  "author": "Student",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
